@@ -1,6 +1,4 @@
-# HCPF
 
-Bio-Inspired Hierarchical Cross-Pathway Fusion for Defect Segmentation in In-Service Aerospace Engine Blades
 
 ## 🔗 Dataset
 
